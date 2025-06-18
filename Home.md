@@ -44,7 +44,7 @@ French written texts and speech transcriptions. Second Asian Pacific Corpus ling
 syntaxique du français. Journée ATALA "Quels analyseurs syntaxiques pour le français ?", Oct 2009,
 Paris, France. pp.1-6. [⟨hal-00433879⟩](https://hal.science/hal-00433879v1)
 
-# Le logiciel MarsaTag
+## Le logiciel MarsaTag
 
 Domaine d’activité : Traitement Automatique des Langues, étiquetage syntaxique automatique du français écrit ou parlé
 
