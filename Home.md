@@ -44,7 +44,10 @@ French written texts and speech transcriptions. Second Asian Pacific Corpus ling
 syntaxique du français. Journée ATALA "Quels analyseurs syntaxiques pour le français ?", Oct 2009,
 Paris, France. pp.1-6. [⟨hal-00433879⟩](https://hal.science/hal-00433879v1)
 
-<img src="https://github.com/srauzy/MarsaTag/blob/master/images/logo_marsatag.png" alt="MarsaTagLogo" height="150px"/> <img src="https://github.com/srauzy/MarsaTag/blob/master/images/marsatag_ui_ex_1.jpg" alt="HeadModel" height="150px"/> <img src="https://github.com/srauzy/MarsaTag/blob/master/images/marsatag_output_ex_2.jpg" alt="MarsaTagOutpuptMARS" height="150px"/> 
+***
+<img src="https://github.com/srauzy/MarsaTag/blob/main/images/marsatag_ui_ex_1.jpg" alt="HeadModel" height="150px"/> <img src="https://github.com/srauzy/MarsaTag/blob/main/images/logo_marsatag.png" alt="MarsaTagLogo" height="150px"/> <img src="https://github.com/srauzy/MarsaTag/blob/main/images/marsatag_output_ex_2.jpg" alt="MarsaTagOutpuptMARS" height="150px"/>
+
+***
 
 ## Le logiciel MarsaTag
 
