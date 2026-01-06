@@ -1,7 +1,7 @@
 # The `MarsaTag` project: A tagger for french written texts and speech transcriptions
 
 **Author:** Stéphane Rauzy, Aix Marseille University & CNRS, Laboratoire Parole et Language, Aix-en-Provence, France
-<br> **Scientific contributors:** Morgane Ader, Philippe Blache (LPL, CNRS & AMU), Grégoire Moreau de Montcheuil, Stéphane Rauzy (LPL, CNRS & AMU)
+<br> **Scientific contributors:** Morgane Ader, Philippe Blache (LPL, CNRS & AMU), Auriane Boudin (LPL, AMU), Grégoire Moreau de Montcheuil, Stéphane Rauzy (LPL, CNRS & AMU)
 
 ## The MarsaTag software
 
